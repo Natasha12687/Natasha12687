@@ -72,6 +72,7 @@ Collaboration across teams and disciplines
 📫 Contact
 
 Email: o.morebantwa02@gmail.com
+Contact: 0717760908
 
 Location: Johannesburg, South Africa
 
